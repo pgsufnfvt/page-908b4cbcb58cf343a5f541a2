@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b079c46676c0df66cc7b1fb4",
+  "owner": "pgsufnfvt",
+  "repo": "page-908b4cbcb58cf343a5f541a2",
+  "title": "53加速器(53vpn)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "908b4cbcb58cf343a5f541a2",
+      "a": "53加速器(53vpn)",
+      "b": "稳定全球clash加速器",
+      "entity": "53加速器(53vpn)",
+      "brand": "53加速器(53vpn)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2db5eb20835fcf9b67be3277f4c2ea2ba9e7419a4b975e767238d533c8da064e",
+      "content": {
+        "primary_entity": "53加速器(53vpn)",
+        "keyword1": "53加速器(53vpn)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择匹配的 Clash 客户端，再导入订阅配置，即可在电脑、手机或路由器上使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选对套餐，连上节点，即刻开始加速。",
+          "AI_CLOSING_TITLE": "开始使用 53加速器",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、3 台设备，旗舰版每月 300GB 流量、5 台设备并含 IPLC 专线游戏优化，团队版每月 1000GB 流量、20 台设备。套餐均可按年付，价格更优惠，适合按设备数量与流量需求灵活选择。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个角度选择适合自己的订阅方案。",
+          "AI_FEATURES_TITLE": "套餐要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线与游戏加速优化，团队版提供 VIP 专属高带宽节点，满足大流量与低延迟场景。",
+          "AI_FEATURE_TEXT_3": "三档均支持月付与年付，年付方案价格更低。按设备数量与月流量选择套餐，避免资源不足或浪费。",
+          "AI_FEATURE_TITLE_1": "流量与设备对比",
+          "AI_FEATURE_TITLE_2": "线路与场景匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备要求、按文档导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "53加速器(53vpn)面向需要跨区域访问的用户，提供多档套餐与多条线路。选择基础版、旗舰版或团队版后，按设备类型安装 Clash 客户端并导入订阅，即可按所选套餐的流量与设备数量使用。",
+          "AI_HERO_SUBTITLE": "稳定线路，多端加速",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线与游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合流媒体与游戏场景，团队版适合多设备团队协作，按需选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量与设备数量，在基础版、旗舰版、团队版之间选择合适的一档。",
+          "AI_STEP_TEXT_2": "确认当前设备系统与 Clash 客户端的适配要求，准备好对应的安装环境。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅配置，连接节点后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "53加速器 多档订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月15元含100GB流量，支持3台设备；旗舰版每月35元含300GB流量，支持5台设备；团队版每月85元含1000GB流量，支持20台设备，可按年付节省费用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持5台设备同时在线，团队版支持20台，基础版支持3台。若家里手机、平板和电脑数量较多，建议选择设备数更高的套餐。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，例如基础版年付150元、旗舰版年付350元、团队版年付850元，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "在对应设备客户端中导入订阅链接后即可使用，不同客户端操作略有差异，可查阅对应客户端的配置说明逐步完成。",
+          "AI_FAQ_ANSWER_5": "选择套餐并完成支付后，系统会提供订阅信息，按设备客户端指引导入后即可在支持的设备上使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "53加速器套餐价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "选择年付还是月付更划算？",
+          "AI_FAQ_QUESTION_4": "订阅后如何在客户端导入使用？",
+          "AI_FAQ_QUESTION_5": "购买套餐后可以立即使用吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "7czsob.cn",
+    "host": "7czsob.cn"
+  },
+  "file_hashes": {
+    "index.html": "ec496d4a30d64737c21703f942272f7ca0d816867741cbc1b72a315605b21b74",
+    "sitemap.xml": "3c8a745fb1d73b20b0a6f59bccf31477e5a9d1c53cb3bd96d6d326148ce823dd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a615b08a3919345839b636c70c137f753cdbc220298a7d3a14a0a0d192003bee",
+    "robots.txt": "c72b5e30a4c0b316934061bd2bcac1c8cfb871743caa06855b49d787b8632f95",
+    "6f9e2bdba6306928d8073ba5bf42cd17.txt": "f72b3834aab9cc06a0c3fc9f6ba077dd0e97fa5801ac763fd4c48ae85cce142c"
+  },
+  "revision": "0e463258086753416989f0f2324fa95deea34aa4a582a68ceef440cb6cc093d1"
+}
